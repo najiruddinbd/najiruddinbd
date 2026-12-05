@@ -1,24 +1,80 @@
-![Wordpress Developer & CST Student](https://yt3.googleusercontent.com/3itTuP2hYVeuVfUUr93ZHHEvhV0HVORjtdD5SzeeVNBLX2GsKUz0BC3gLLd75sgiDIAzi1Tw4Q=w1707-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj)
+![WordPress Developer & CST Student](https://yt3.googleusercontent.com/3itTuP2hYVeuVfUUr93ZHHEvhV0HVORjtdD5SzeeVNBLX2GsKUz0BC3gLLd75sgiDIAzi1Tw4Q=w1707-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj)
 
-### Hi there 👋, I'm Najir Uddin 👋
-#### Wordpress Developer & CST Student
+### Hi there 👋, I'm Najir Uddin
+#### WordPress Developer | Web Developer | Diploma in Computer Science & Technology Student
 
+I'm a Web Developer from Bangladesh with practical experience in WordPress development, website customization, and frontend technologies.
 
-I focus on building beautiful and user-friendly websites using modern design techniques.
+Since late 2022, I've been working on real-world website projects, building modern, responsive, and user-friendly websites. I enjoy solving problems, exploring new technologies, and continuously improving my development skills.
 
-Skills: HTML / CSS / WordPress / Elementor
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on Web Development 
-- 🌱 I’m currently learning Apps Development 
-- 👯 I’m looking to collaborate on Github 
-- 🤔 I’m looking for help with improving my coding skills and learning advanced web development. 
-- 💬 Ask me about HTML, CSS, WordPress, and building responsive websites. 
-- 📫 How to reach me: najiru716@gmail.com 
-- 😄 Pronouns: He/Him 
-- ⚡ Fun fact: I love designing beautiful websites and learning new things every day. 
+- 💼 Working as a Junior Web Developer.
+- 🌐 Working with WordPress development and website customization since 2022.
+- 🎨 Experienced in Elementor, HTML, CSS, and SCSS.
+- 🛒 Experienced with WooCommerce and eCommerce solutions.
+- 🧩 Working with Contact Form 7 and other WordPress plugins.
+- ⚙️ Familiar with PHP fundamentals.
+- 📚 Currently strengthening my frontend development and programming fundamentals through structured learning and practical projects.
+- 🚀 Working toward becoming a skilled Software Engineer.
+- 🤝 Interested in collaboration, open-source projects, and learning from the developer community.
 
+## 🛠️ Skills & Technologies
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/najiruddinbd)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/najiruddin/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg' alt='facebook' height='40'>](https://www.facebook.com/najiruddinbd)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg' alt='instagram' height='40'>](https://www.instagram.com/najiruddinbd/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg' alt='twitter' height='40'>](https://twitter.com/@najiruddinbd)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/codepen.svg' alt='codepen' height='40'>](https://codepen.io/najiruddinbd)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/youtube.svg' alt='YouTube' height='40'>](https://www.youtube.com/channel/@najiruddinbd)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/icloud.svg' alt='website' height='40'>](najiruddin.noborong.com)  
+**Frontend Development**
+- HTML5
+- CSS3
 
-<a href='https://docs.github.com/en/developers'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/devbadge.gif' width='40' height='40'></a> <a href='https://github.com/pricing'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/pro.gif' width='40' height='40'></a> <a href='https://stars.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/starbadge.gif' width='35' height='35'></a> <a href='https://docs.github.com/en/github/supporting-the-open-source-community-with-github-sponsors'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/sponsorbadge.gif' width='35' height='35'></a> 
+**CMS & Website Development**
+- WordPress
+- Elementor
+- WooCommerce
+- Contact Form 7
+- WordPress Theme & Plugin Customization
 
+**Programming**
+- PHP (Basic)
+- JavaScript (Learning)
+
+**Tools & Platforms**
+- Git
+- GitHub
+- Visual Studio Code
+
+## 🌱 Currently Improving
+
+- Frontend development fundamentals
+- JavaScript and programming concepts
+- PHP and WordPress development
+- Git and GitHub workflow
+- Problem-solving and software engineering practices
+
+## 🎯 My Goal
+
+My goal is to become a skilled Software Engineer by combining my practical web development experience with strong programming fundamentals, continuous learning, and real-world project development.
+
+## 💬 Ask Me About
+
+- WordPress Development
+- Elementor
+- HTML & CSS
+- Responsive Website Design
+- WooCommerce
+- Website Customization
+
+## 📫 Contact Me
+
+- **Email:** najiru716@gmail.com
+- **GitHub:** [@najiruddinbd](https://github.com/najiruddinbd)
+- **LinkedIn:** [najiruddin](https://www.linkedin.com/in/najiruddin/)
+- **Facebook:** [najiruddinbd](https://www.facebook.com/najiruddinbd)
+
+## 🌐 Connect With Me
+
+[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/najiruddinbd)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/najiruddin/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg' alt='facebook' height='40'>](https://www.facebook.com/najiruddinbd)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg' alt='instagram' height='40'>](https://www.instagram.com/najiruddinbd/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg' alt='twitter' height='40'>](https://twitter.com/@najiruddinbd)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/codepen.svg' alt='codepen' height='40'>](https://codepen.io/najiruddinbd)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/youtube.svg' alt='YouTube' height='40'>](https://www.youtube.com/channel/@najiruddinbd)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/icloud.svg' alt='website' height='40'>](https://najiruddin.noborong.com)
+
+<a href='https://docs.github.com/en/developers'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/devbadge.gif' width='40' height='40'></a> <a href='https://github.com/pricing'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/pro.gif' width='40' height='40'></a> <a href='https://stars.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/starbadge.gif' width='35' height='35'></a> <a href='https://docs.github.com/en/github/supporting-the-open-source-community-with-github-sponsors'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/sponsorbadge.gif' width='35' height='35'></a>
+
+---
+
+*Building real projects, strengthening fundamentals, and growing continuously.* 🚀
