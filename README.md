@@ -1,4 +1,8 @@
-![WordPress Developer & CST Student](https://yt3.googleusercontent.com/3itTuP2hYVeuVfUUr93ZHHEvhV0HVORjtdD5SzeeVNBLX2GsKUz0BC3gLLd75sgiDIAzi1Tw4Q=w1707-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/najiruddinbd/najiruddinbd/main/github_banner.png"
+       width="100%"
+       alt="Najir Uddin - WordPress Developer & Web Developer">
+</p>
 
 ### Hi there 👋, I'm Najir Uddin
 #### WordPress Developer | Web Developer | Diploma in Computer Science & Technology Student
