@@ -15,7 +15,7 @@ Since late 2022, I've been working on real-world website projects, building mode
 
 - 💼 Working as a Junior Web Developer.
 - 🌐 Working with WordPress development and website customization since 2022.
-- 🎨 Experienced in Elementor, HTML, CSS, and SCSS.
+- 🎨 Experienced in Elementor, HTML, and CSS.
 - 🛒 Experienced with WooCommerce and eCommerce solutions.
 - 🧩 Working with Contact Form 7 and other WordPress plugins.
 - ⚙️ Familiar with PHP fundamentals.
